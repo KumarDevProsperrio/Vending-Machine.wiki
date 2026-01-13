@@ -9,15 +9,22 @@
            |- <C> MySql
            |- ...others based on requirement
 
-<I> Items
-        |- <C> Drinks
-        |- <C> Snacks
+<I> Items (capacity, price)
+        |- <C> Drinks (<C> Coke, <C> Pepsi, ...)
+        |- <C> Snacks (<C> Chips, <C> Biscuits, ...)
 
-<C> Vending Machine (totalAmnt, capacity, ...)
+<C> VendingMachine (totalAmnt, ...)
 
-<C> Drinks (capacity, price)
+<I> PaymentMethod
+                |- <C> UPI
+                |- <C> NetBanking
+                |- ...others
+
+<C> Drinks 
 <C> Customer 
 <C> Admin
+<C> UPI
+<C> NetBanking
 
 
           
